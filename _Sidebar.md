@@ -3,3 +3,5 @@
 
 **First Steps**
 * [Getting Started](https://github.com/achiyazigi/weighted-graph-DS/wiki/Getting-Started)
+
+* [Initialization And Example Functions](https://github.com/achiyazigi/weighted-graph-DS/wiki/Initialization-and-example-Functions)
