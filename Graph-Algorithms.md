@@ -7,10 +7,10 @@
 > `weighted_graph g1 = ga.copy()`
 ### Check connectivity of g0:
 > `boolean con = ga.isConnected();`
-### Check shortest path distance between <src> and <dest>:
+### Check shortest path distance between src and dest:
 > `double dis = ga.shortestPathDist(<src>, <dest>);`
 >> If there is no such path, return -1.
-### Get a list of nodes in the shortest path between <src> and <dest>:
+### Get a list of nodes in the shortest path between src and dest:
 > `List<node_info> = ga.shortestPath(<src>, <dest>);`
 >> If there is no path, return null.
 ### Save g0 as an output stream:
